@@ -147,7 +147,6 @@
     var groups = [
       ".section-head",
       ".about-body > *",
-      ".about-photo",
       ".role",
       ".focus, .paper",
       ".skill-group",
